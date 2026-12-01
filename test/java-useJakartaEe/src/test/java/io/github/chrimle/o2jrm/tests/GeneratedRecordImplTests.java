@@ -48,36 +48,33 @@ final class GeneratedRecordImplTests extends GeneratedRecordTests {
   @SuppressWarnings("unused")
   static List<GeneratedSource> allPluginExecutionsAndGeneratedRecordCombinations() {
     return Stream.of(PluginExecutionImpl.values())
-        .flatMap(
-            pluginExecution ->
-                Stream.of(GeneratedRecordImpl.values())
-                    .map(
-                        generatedRecord ->
-                            new GeneratedSource(
-                                pluginExecution,
-                                generatedRecord,
-                                generatedRecord.getGeneratedFields(
-                                    generatedRecord, pluginExecution),
-                                GeneratedClass.getClass(generatedRecord, pluginExecution),
-                                Map.of(
-                                    BeanValidationAnnotation.VALID,
-                                    jakarta.validation.Valid.class,
-                                    BeanValidationAnnotation.NOT_NULL,
-                                    jakarta.validation.constraints.NotNull.class,
-                                    BeanValidationAnnotation.PATTERN,
-                                    jakarta.validation.constraints.Pattern.class,
-                                    BeanValidationAnnotation.SIZE,
-                                    jakarta.validation.constraints.Size.class,
-                                    BeanValidationAnnotation.MIN,
-                                    jakarta.validation.constraints.Min.class,
-                                    BeanValidationAnnotation.MAX,
-                                    jakarta.validation.constraints.Max.class,
-                                    BeanValidationAnnotation.DECIMAL_MIN,
-                                    jakarta.validation.constraints.DecimalMin.class,
-                                    BeanValidationAnnotation.DECIMAL_MAX,
-                                    jakarta.validation.constraints.DecimalMax.class,
-                                    BeanValidationAnnotation.EMAIL,
-                                    jakarta.validation.constraints.Email.class))))
+        .flatMap(pluginExecution ->
+            Stream.of(GeneratedRecordImpl.values())
+                .map(generatedRecord ->
+                    new GeneratedSource(
+                        pluginExecution,
+                        generatedRecord,
+                        generatedRecord.getGeneratedFields(generatedRecord, pluginExecution),
+                        GeneratedClass.getClass(generatedRecord, pluginExecution),
+                        Map.of(
+                            BeanValidationAnnotation.VALID,
+                            jakarta.validation.Valid.class,
+                            BeanValidationAnnotation.NOT_NULL,
+                            jakarta.validation.constraints.NotNull.class,
+                            BeanValidationAnnotation.PATTERN,
+                            jakarta.validation.constraints.Pattern.class,
+                            BeanValidationAnnotation.SIZE,
+                            jakarta.validation.constraints.Size.class,
+                            BeanValidationAnnotation.MIN,
+                            jakarta.validation.constraints.Min.class,
+                            BeanValidationAnnotation.MAX,
+                            jakarta.validation.constraints.Max.class,
+                            BeanValidationAnnotation.DECIMAL_MIN,
+                            jakarta.validation.constraints.DecimalMin.class,
+                            BeanValidationAnnotation.DECIMAL_MAX,
+                            jakarta.validation.constraints.DecimalMax.class,
+                            BeanValidationAnnotation.EMAIL,
+                            jakarta.validation.constraints.Email.class))))
         .toList();
   }
 }

@@ -634,11 +634,10 @@ public final class CustomAssertions extends CustomUtilityAssertions {
    */
   public static void assertClassHasEnumConstantWithName(
       final Class<?> aClass, final String expectedName) {
-    Assertions.assertTrue(
-        () ->
-            Arrays.stream(assertClassHasEnumConstants(aClass))
-                .map(Enum::name)
-                .anyMatch(expectedName::equals));
+    Assertions.assertTrue(() ->
+        Arrays.stream(assertClassHasEnumConstants(aClass))
+            .map(Enum::name)
+            .anyMatch(expectedName::equals));
   }
 
   /**
@@ -651,11 +650,10 @@ public final class CustomAssertions extends CustomUtilityAssertions {
    */
   public static void assertClassDoesNotHaveEnumConstantWithName(
       final Class<?> aClass, final String unexpectedName) {
-    Assertions.assertTrue(
-        () ->
-            Arrays.stream(assertClassHasEnumConstants(aClass))
-                .map(Enum::name)
-                .noneMatch(unexpectedName::equals));
+    Assertions.assertTrue(() ->
+        Arrays.stream(assertClassHasEnumConstants(aClass))
+            .map(Enum::name)
+            .noneMatch(unexpectedName::equals));
   }
 
   /**
@@ -688,9 +686,8 @@ public final class CustomAssertions extends CustomUtilityAssertions {
     Assertions.assertArrayEquals(
         expectedValues,
         Arrays.stream(assertClassHasEnumConstants(aClass))
-            .map(
-                enumConstant ->
-                    Assertions.assertDoesNotThrow(() -> getValueMethod.invoke(enumConstant)))
+            .map(enumConstant ->
+                Assertions.assertDoesNotThrow(() -> getValueMethod.invoke(enumConstant)))
             .toArray(),
         () -> aClass.getCanonicalName() + " does NOT have the expected enum constants");
   }
@@ -708,9 +705,8 @@ public final class CustomAssertions extends CustomUtilityAssertions {
     final Method getValueMethod = assertClassHasMethod(aClass, "getValue");
     Assertions.assertTrue(
         Arrays.stream(assertClassHasEnumConstants(aClass))
-            .map(
-                enumConstant ->
-                    Assertions.assertDoesNotThrow(() -> getValueMethod.invoke(enumConstant)))
+            .map(enumConstant ->
+                Assertions.assertDoesNotThrow(() -> getValueMethod.invoke(enumConstant)))
             .anyMatch(expectedValue::equals));
   }
 }
