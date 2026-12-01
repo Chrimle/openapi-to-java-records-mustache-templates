@@ -99,11 +99,10 @@ public class GeneratedRecordTestUtils {
         CustomAssertions.assertClassHasMethod(object.getClass(), generatedField.name()),
         generatedField
             .defaultValue()
-            .orElseGet(
-                () ->
-                    generatedField.isNullable()
-                        ? null
-                        : getClassSpecificDefaultValue(generatedField.type())),
+            .orElseGet(() ->
+                generatedField.isNullable()
+                    ? null
+                    : getClassSpecificDefaultValue(generatedField.type())),
         object);
   }
 

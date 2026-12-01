@@ -42,35 +42,33 @@ final class GeneratedEnumImplTests extends GeneratedEnumTests {
   @SuppressWarnings("unused")
   static List<GeneratedSource> allPluginExecutionsAndGeneratedEnumCombinations() {
     return Stream.of(PluginExecutionImpl.values())
-        .flatMap(
-            pluginExecution ->
-                Stream.of(GeneratedEnumImpl.values())
-                    .map(
-                        generatedEnum ->
-                            new GeneratedSource(
-                                pluginExecution,
-                                generatedEnum,
-                                generatedEnum.getGeneratedFields(generatedEnum, pluginExecution),
-                                GeneratedClass.getClass(generatedEnum, pluginExecution),
-                                Map.of(
-                                    BeanValidationAnnotation.VALID,
-                                    javax.validation.Valid.class,
-                                    BeanValidationAnnotation.NOT_NULL,
-                                    javax.validation.constraints.NotNull.class,
-                                    BeanValidationAnnotation.PATTERN,
-                                    javax.validation.constraints.Pattern.class,
-                                    BeanValidationAnnotation.SIZE,
-                                    javax.validation.constraints.Size.class,
-                                    BeanValidationAnnotation.MIN,
-                                    javax.validation.constraints.Min.class,
-                                    BeanValidationAnnotation.MAX,
-                                    javax.validation.constraints.Max.class,
-                                    BeanValidationAnnotation.DECIMAL_MIN,
-                                    javax.validation.constraints.DecimalMin.class,
-                                    BeanValidationAnnotation.DECIMAL_MAX,
-                                    javax.validation.constraints.DecimalMax.class,
-                                    BeanValidationAnnotation.EMAIL,
-                                    javax.validation.constraints.Email.class))))
+        .flatMap(pluginExecution ->
+            Stream.of(GeneratedEnumImpl.values())
+                .map(generatedEnum ->
+                    new GeneratedSource(
+                        pluginExecution,
+                        generatedEnum,
+                        generatedEnum.getGeneratedFields(generatedEnum, pluginExecution),
+                        GeneratedClass.getClass(generatedEnum, pluginExecution),
+                        Map.of(
+                            BeanValidationAnnotation.VALID,
+                            javax.validation.Valid.class,
+                            BeanValidationAnnotation.NOT_NULL,
+                            javax.validation.constraints.NotNull.class,
+                            BeanValidationAnnotation.PATTERN,
+                            javax.validation.constraints.Pattern.class,
+                            BeanValidationAnnotation.SIZE,
+                            javax.validation.constraints.Size.class,
+                            BeanValidationAnnotation.MIN,
+                            javax.validation.constraints.Min.class,
+                            BeanValidationAnnotation.MAX,
+                            javax.validation.constraints.Max.class,
+                            BeanValidationAnnotation.DECIMAL_MIN,
+                            javax.validation.constraints.DecimalMin.class,
+                            BeanValidationAnnotation.DECIMAL_MAX,
+                            javax.validation.constraints.DecimalMax.class,
+                            BeanValidationAnnotation.EMAIL,
+                            javax.validation.constraints.Email.class))))
         .toList();
   }
 }
