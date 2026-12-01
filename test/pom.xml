@@ -376,6 +376,9 @@
                                     <include>src/main/**/*.java</include>
                                     <include>src/test/**/*.java</include>
                                 </includes>
+                                <excludes>
+                                    <exclude>target/generated-sources/**/*.java</exclude>
+                                </excludes>
                             </java>
                         </configuration>
                     </execution>
