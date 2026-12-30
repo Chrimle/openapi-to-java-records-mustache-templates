@@ -49,7 +49,8 @@ If you have feedback or suggestions, please share it in either [Discussions](htt
 
 These _mustache templates_ (**[latest release](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases)**) are backwards-compatible and are continuously tested with all these versions:
 
-- [7.28.0](https://github.com/OpenAPITools/openapi-generator/releases/tag/v7.28.0) - 2026, Nov 26 (latest)
+- [7.29.0](https://github.com/OpenAPITools/openapi-generator/releases/tag/v7.29.0) - 2026, Dec 24 (latest)
+- [7.28.0](https://github.com/OpenAPITools/openapi-generator/releases/tag/v7.28.0) - 2026, Nov 26
 - [7.27.0](https://github.com/OpenAPITools/openapi-generator/releases/tag/v7.27.0) - 2026, Nov 2
 - [7.26.0](https://github.com/OpenAPITools/openapi-generator/releases/tag/v7.26.0) - 2026, Oct 6
 - [7.25.0](https://github.com/OpenAPITools/openapi-generator/releases/tag/v7.25.0) - 2026, Aug 24
