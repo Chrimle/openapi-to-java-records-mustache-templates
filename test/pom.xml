@@ -45,7 +45,7 @@
         <!-- Dependency Versions -->
         <okhttp.version>4.12.1</okhttp.version>
         <swagger.version>2.2.55</swagger.version>
-        <spring-boot.version>3.5.15</spring-boot.version>
+        <spring-boot.version>4.2.1</spring-boot.version>
         <spring-web.version>6.2.19</spring-web.version>
         <!-- / Dependency Versions -->
 
