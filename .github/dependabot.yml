@@ -14,6 +14,15 @@ updates:
     labels:
       - "dependencies"
 
+  - package-ecosystem: maven
+    directory: /test
+    schedule:
+      interval: daily
+    assignees:
+      - "Chrimle"
+    labels:
+      - "test"
+
   - package-ecosystem: github-actions
     directory: /
     schedule:
