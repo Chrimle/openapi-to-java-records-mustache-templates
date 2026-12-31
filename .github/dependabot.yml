@@ -21,6 +21,7 @@ updates:
     assignees:
       - "Chrimle"
     labels:
+      - "dependencies"
       - "test"
 
   - package-ecosystem: github-actions
